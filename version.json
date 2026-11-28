@@ -1,6 +1,6 @@
 {
-  "versionCode": 181,
-  "versionName": "0.9.174",
+  "versionCode": 182,
+  "versionName": "0.9.175",
   "apkUrl": "https://github.com/alzaubi/smart_gwm/releases/download/0.9.174/SmartLauncher_0.9.174.apk",
   "sha256": "b0279fcb7d4f6f37a7c1bab8c24ba5fb49253c2ffd526ddb17c68e273362ae6b",
   "notes": "GRID off-road view (tilt, lighting, cluster grid), GRID disabled on H6/H7 (non-4WD), horizon black-band fix, headlights follow car tilt, steering Return exits cluster grid."
