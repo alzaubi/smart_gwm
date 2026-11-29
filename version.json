@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "0.9.175",
-  "apkUrl": "https://github.com/alzaubi/smart_gwm/releases/download/0.9.174/SmartLauncher_0.9.174.apk",
-  "sha256": "b0279fcb7d4f6f37a7c1bab8c24ba5fb49253c2ffd526ddb17c68e273362ae6b",
-  "notes": "GRID off-road view (tilt, lighting, cluster grid), GRID disabled on H6/H7 (non-4WD), horizon black-band fix, headlights follow car tilt, steering Return exits cluster grid."
+  "versionCode": 198,
+  "versionName": "0.9.191",
+  "apkUrl": "https://github.com/alzaubi/smart_gwm/releases/download/0.9.191/SmartLauncher_0.9.191.apk",
+  "sha256": "0830e2bf66c6a0f07a0a210e2e8183b9eb1aa0940d34577c9e0ce2b25f0657bb",
+  "notes": "2D map: car snaps onto the route and faces along it, lifted above the bottom bar; route line trims behind the car (forward-only, handles looping routes); left rail stays hidden under all dialogs; send-location QR auto-closes; directions no longer flicker. Plus the send-location-by-QR feature."
 }
