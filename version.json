@@ -1,7 +1,7 @@
 {
-  "versionCode": 198,
-  "versionName": "0.9.191",
-  "apkUrl": "https://github.com/alzaubi/smart_gwm/releases/download/0.9.191/SmartLauncher_0.9.191.apk",
-  "sha256": "0830e2bf66c6a0f07a0a210e2e8183b9eb1aa0940d34577c9e0ce2b25f0657bb",
-  "notes": "2D map: car snaps onto the route and faces along it, lifted above the bottom bar; route line trims behind the car (forward-only, handles looping routes); left rail stays hidden under all dialogs; send-location QR auto-closes; directions no longer flicker. Plus the send-location-by-QR feature."
+  "versionCode": 243,
+  "versionName": "0.9.236",
+  "apkUrl": "https://github.com/alzaubi/smart_gwm/releases/download/0.9.236/SmartLauncher_0.9.236.apk",
+  "sha256": "5fc64863be226e9405e237fa99976a9a239fca21c699c29c277b80f6795369e5",
+  "notes": "Tyres matte black (incl. Tank500); fixed headlight/tail-light showing through the glass on H6/H7/Tank700; opaque seats H7/Tank700; real 3D car with true paint in ADAS + cluster; ADAS car no longer spins while driving; GRID for H7; window-glass glitch fixed; Engine Sound in launcher card."
 }
