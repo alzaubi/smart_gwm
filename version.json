@@ -1,7 +1,7 @@
 {
-    "versionCode":  250,
-    "versionName":  "0.9.243",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.243/SmartLauncher_0.9.243.apk",
-    "sha256":  "b83409203b7dc97fccb89fec2c931abab501328f29eea19ac3bfd2142270d1b8",
-    "notes":  "0.9.243: returning Google Maps (GBox) from the cluster now brings back SmartGWM (or the app you were using), never GWM\u0027s original launcher."
+    "versionCode":  251,
+    "versionName":  "0.9.244",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.244/SmartLauncher_0.9.244.apk",
+    "sha256":  "cc6fc293524c66355bd997b08e6a8a979d5fb2575c0aba2fa3f547aa8f2cd2e9",
+    "notes":  "0.9.244: the ADAS car is back to its normal size (it was too small since 0.9.239) and keeps a fixed size."
 }
