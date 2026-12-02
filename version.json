@@ -1,7 +1,7 @@
 {
-  "versionCode": 243,
-  "versionName": "0.9.236",
-  "apkUrl": "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.236/SmartLauncher_0.9.236.apk",
-  "sha256": "5fc64863be226e9405e237fa99976a9a239fca21c699c29c277b80f6795369e5",
-  "notes": "Tyres matte black (incl. Tank500); fixed headlight/tail-light showing through the glass on H6/H7/Tank700; opaque seats H7/Tank700; real 3D car with true paint in ADAS + cluster; ADAS car no longer spins while driving; GRID for H7; window-glass glitch fixed; Engine Sound in launcher card."
+    "versionCode":  245,
+    "versionName":  "0.9.238",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.238/SmartLauncher_0.9.238.apk",
+    "sha256":  "8c61184d184425da8636e87f67a70d032c811b130933e1c6a577a5e3765248f2",
+    "notes":  "0.9.238: fixed app crash when opening the map after GRID (dashboard reloaded); fixed crash when the launcher closes; Settings: intro on/off switch; Engine Sound opens on page 1 and follows the real idle RPM."
 }
