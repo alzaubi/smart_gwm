@@ -1,7 +1,7 @@
 {
-    "versionCode":  247,
-    "versionName":  "0.9.240",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.240/SmartLauncher_0.9.240.apk",
-    "sha256":  "e4a24b29694e6fbb90e3c83342e5774b16da2dddcf228f2515def847f809c532",
-    "notes":  "0.9.240: Weather and Prayer icons built in (show on every car); map mode keeps the cards hidden, swipe up to show them; VisionFT star transparency shows only the gauges over CarPlay (no wallpaper). Includes 0.9.239 ADAS car size fix."
+    "versionCode":  248,
+    "versionName":  "0.9.241",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.241/SmartLauncher_0.9.241.apk",
+    "sha256":  "52ca64dce7aac311e1fcc79f1927aa7c81f11a9e7690cdc7194bb628e75cee3e",
+    "notes":  "0.9.241: long-press the home wallpaper for 118 HD images, 25 video wallpapers and send-from-phone (QR); Google Maps in GBox can be sent to the cluster and back; store downloads continue when you leave the store; ADAS car stays straight after short stops; launcher wallpaper tab removed from Settings."
 }
