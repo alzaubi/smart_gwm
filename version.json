@@ -1,7 +1,7 @@
 {
-    "versionCode":  248,
-    "versionName":  "0.9.241",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.241/SmartLauncher_0.9.241.apk",
-    "sha256":  "52ca64dce7aac311e1fcc79f1927aa7c81f11a9e7690cdc7194bb628e75cee3e",
-    "notes":  "0.9.241: long-press the home wallpaper for 118 HD images, 25 video wallpapers and send-from-phone (QR); Google Maps in GBox can be sent to the cluster and back; store downloads continue when you leave the store; ADAS car stays straight after short stops; launcher wallpaper tab removed from Settings."
+    "versionCode":  249,
+    "versionName":  "0.9.242",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.242/SmartLauncher_0.9.242.apk",
+    "sha256":  "570b2286e03b864a37ea49600817b149ae8466d440303d08279f37d7a61dc2ad",
+    "notes":  "0.9.242: Google Maps (GBox) on the cluster: goes straight to the cluster when already running, return is safe (no more head-unit restarts); apps on the cluster now show through every gauge theme (incl. HTML themes) and your wallpaper/transparency is restored exactly on return; slow GBox starts no longer fail."
 }
