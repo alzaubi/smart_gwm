@@ -1,7 +1,7 @@
 {
-    "versionCode":  249,
-    "versionName":  "0.9.242",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.242/SmartLauncher_0.9.242.apk",
-    "sha256":  "570b2286e03b864a37ea49600817b149ae8466d440303d08279f37d7a61dc2ad",
-    "notes":  "0.9.242: Google Maps (GBox) on the cluster: goes straight to the cluster when already running, return is safe (no more head-unit restarts); apps on the cluster now show through every gauge theme (incl. HTML themes) and your wallpaper/transparency is restored exactly on return; slow GBox starts no longer fail."
+    "versionCode":  250,
+    "versionName":  "0.9.243",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.243/SmartLauncher_0.9.243.apk",
+    "sha256":  "b83409203b7dc97fccb89fec2c931abab501328f29eea19ac3bfd2142270d1b8",
+    "notes":  "0.9.243: returning Google Maps (GBox) from the cluster now brings back SmartGWM (or the app you were using), never GWM\u0027s original launcher."
 }
