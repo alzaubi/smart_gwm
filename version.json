@@ -1,7 +1,7 @@
 {
-    "versionCode":  245,
-    "versionName":  "0.9.238",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.238/SmartLauncher_0.9.238.apk",
-    "sha256":  "8c61184d184425da8636e87f67a70d032c811b130933e1c6a577a5e3765248f2",
-    "notes":  "0.9.238: fixed app crash when opening the map after GRID (dashboard reloaded); fixed crash when the launcher closes; Settings: intro on/off switch; Engine Sound opens on page 1 and follows the real idle RPM."
+    "versionCode":  246,
+    "versionName":  "0.9.239",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.239/SmartLauncher_0.9.239.apk",
+    "sha256":  "fda96d72d25d00f2bae461b1576294a724aa3ad9e2c38e7031f23e24a8b881e3",
+    "notes":  "0.9.239: ADAS car always the right size (it could start tiny after stopping with the map open); plus all 0.9.238 fixes: map crash after GRID, crash when the launcher closes, intro on/off switch, Engine Sound page 1 + real idle RPM."
 }
