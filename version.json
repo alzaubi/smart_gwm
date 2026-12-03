@@ -1,7 +1,7 @@
 {
-    "versionCode":  251,
-    "versionName":  "0.9.244",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.244/SmartLauncher_0.9.244.apk",
-    "sha256":  "cc6fc293524c66355bd997b08e6a8a979d5fb2575c0aba2fa3f547aa8f2cd2e9",
-    "notes":  "0.9.244: the ADAS car is back to its normal size (it was too small since 0.9.239) and keeps a fixed size."
+    "versionCode":  252,
+    "versionName":  "0.9.245",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.245/SmartLauncher_0.9.245.apk",
+    "sha256":  "ef4f5399ebbb94a162e61542a54d0bd3787e8341afba695a4e0033a82c5a949e",
+    "notes":  "0.9.245: Hide apps is now one switch: hides every third-party app and SmartGWM, only the original GWM launcher stays (works on H7 too); Engine Sound plays together with YouTube and other apps; the SmartGWM icon no longer opens Engine Sound."
 }
