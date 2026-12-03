@@ -1,7 +1,7 @@
 {
-    "versionCode":  252,
-    "versionName":  "0.9.245",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.245/SmartLauncher_0.9.245.apk",
-    "sha256":  "ef4f5399ebbb94a162e61542a54d0bd3787e8341afba695a4e0033a82c5a949e",
-    "notes":  "0.9.245: Hide apps is now one switch: hides every third-party app and SmartGWM, only the original GWM launcher stays (works on H7 too); Engine Sound plays together with YouTube and other apps; the SmartGWM icon no longer opens Engine Sound."
+    "versionCode":  253,
+    "versionName":  "0.9.246",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.246/SmartLauncher_0.9.246.apk",
+    "sha256":  "a9b57ab9d609d1af7c83c099249be0f6e59a97580baa8b319052bf5b04ed4711",
+    "notes":  "0.9.246: The SmartGWM cluster dashboard now turns off a few seconds after the ignition is switched off (before it stayed on for about 5 minutes) and comes back when the car starts."
 }
