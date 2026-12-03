@@ -1,7 +1,7 @@
 {
-    "versionCode":  253,
-    "versionName":  "0.9.246",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.246/SmartLauncher_0.9.246.apk",
-    "sha256":  "a9b57ab9d609d1af7c83c099249be0f6e59a97580baa8b319052bf5b04ed4711",
-    "notes":  "0.9.246: The SmartGWM cluster dashboard now turns off a few seconds after the ignition is switched off (before it stayed on for about 5 minutes) and comes back when the car starts."
+    "versionCode":  254,
+    "versionName":  "0.9.247",
+    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.247/SmartLauncher_0.9.247.apk",
+    "sha256":  "80eb580b68d4638e01de42c1735b0d0e5206fe6912e9d5ce86bb65fa87177bab",
+    "notes":  "0.9.247: Updates now come from SmartGWM\u0027s own secure update server (downloads only inside the app). Includes 0.9.246: the cluster dashboard turns off a few seconds after the ignition is switched off."
 }
