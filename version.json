@@ -1,7 +1,0 @@
-{
-    "versionCode":  254,
-    "versionName":  "0.9.247",
-    "apkUrl":  "https://github.com/alzaubi/smart_gwm/releases/download/v0.9.247/SmartLauncher_0.9.247.apk",
-    "sha256":  "80eb580b68d4638e01de42c1735b0d0e5206fe6912e9d5ce86bb65fa87177bab",
-    "notes":  "0.9.247: Updates now come from SmartGWM\u0027s own secure update server (downloads only inside the app). Includes 0.9.246: the cluster dashboard turns off a few seconds after the ignition is switched off."
-}
