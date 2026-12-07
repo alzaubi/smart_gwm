@@ -1395,6 +1395,46 @@
             "author": "",
             "license": "Pexels (free, no attribution)",
             "source": "https://www.pexels.com"
+        },
+        {
+            "file": "34-video.mp4",
+            "thumb": "thumb-34-video.jpg",
+            "title": "Aurora cabins",
+            "seconds": 11.9,
+            "size_mb": 2.1,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
+        },
+        {
+            "file": "35-video.mp4",
+            "thumb": "thumb-35-video.jpg",
+            "title": "Aurora sky",
+            "seconds": 7.6,
+            "size_mb": 2.4,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
+        },
+        {
+            "file": "36-video.mp4",
+            "thumb": "thumb-36-video.jpg",
+            "title": "Snowy forest",
+            "seconds": 21.5,
+            "size_mb": 11.9,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
+        },
+        {
+            "file": "37-video.mp4",
+            "thumb": "thumb-37-video.jpg",
+            "title": "Falling snow",
+            "seconds": 25.0,
+            "size_mb": 4.5,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
         }
     ]
 }
