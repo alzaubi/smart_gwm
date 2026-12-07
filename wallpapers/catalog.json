@@ -1345,6 +1345,56 @@
             "author": "",
             "license": "",
             "source": ""
+        },
+        {
+            "file": "29-video.mp4",
+            "thumb": "thumb-29-video.jpg",
+            "title": "Campfire",
+            "seconds": 9.5,
+            "size_mb": 7.6,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
+        },
+        {
+            "file": "30-video.mp4",
+            "thumb": "thumb-30-video.jpg",
+            "title": "Rain on glass",
+            "seconds": 25.0,
+            "size_mb": 1.3,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
+        },
+        {
+            "file": "31-video.mp4",
+            "thumb": "thumb-31-video.jpg",
+            "title": "Ocean sunset",
+            "seconds": 12.5,
+            "size_mb": 4.8,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
+        },
+        {
+            "file": "32-video.mp4",
+            "thumb": "thumb-32-video.jpg",
+            "title": "Gradient flow",
+            "seconds": 13.0,
+            "size_mb": 1.0,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
+        },
+        {
+            "file": "33-video.mp4",
+            "thumb": "thumb-33-video.jpg",
+            "title": "Rain on pines",
+            "seconds": 12.0,
+            "size_mb": 4.1,
+            "author": "",
+            "license": "Pexels (free, no attribution)",
+            "source": "https://www.pexels.com"
         }
     ]
 }
